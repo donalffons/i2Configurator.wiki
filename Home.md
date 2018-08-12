@@ -6,7 +6,7 @@ Welcome to the i2Configurator wiki!
 ## JS Class Hierarchy
 ![](https://github.com/donalffons/I2Configurator/blob/dev/documentation/Class%20Diagramms%20-%20JS%20Class%20Hierarchy.png?raw=true)
 
-## Example Hierarchy
+## i2Database
 ![](https://github.com/donalffons/I2Configurator/blob/dev/documentation/Class%20Diagramms%20-%20i2Database.png?raw=true)
 
 ## Example Hierarchy
